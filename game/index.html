@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#172d32"><title>Tidewake — The Last Post</title><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="world" aria-label="Three-dimensional world"></canvas>
+<div id="vignette"></div><div id="hud">
+<header><div class="brand"><i>✦</i><div><small>PELAGIC POST SERVICE</small><strong>TIDEWAKE</strong></div></div><div id="nav"></div><div class="clock"><i id="sunicon">☀</i><span id="clock"></span></div></header>
+<aside id="objective"><small>◈ &nbsp; CURRENT DISPATCH</small><b id="questname"></b><span id="questtext"></span><div id="sealbar"></div></aside>
+<div id="region"><small id="regiontype"></small><strong id="regionname"></strong><i></i></div>
+<div id="tip" hidden></div>
+<footer><div id="controls"><kbd>WASD</kbd> move &nbsp; <kbd>drag</kbd> look &nbsp; <kbd>Space</kbd> sail &nbsp; <kbd>E</kbd> use &nbsp; <kbd>M</kbd> atlas &nbsp; <kbd>?</kbd> help</div><button id="atlasbtn">◈ &nbsp; ATLAS <kbd>M</kbd></button></footer>
+</div>
+<div id="toast" role="status"></div>
+<section class="veil" id="menu"><article class="paper landing"><div class="rule"><span>TW / 01</span><span>FIELD EDITION</span></div><small class="eyebrow">PELAGIC POST SERVICE　·　海上邮务局</small><h1>TIDE<span>WAKE</span></h1><p class="subtitle">THE LAST POST　/　潮汐余晖</p><p>The sea swallowed every road but one: the route between three silent signal towers. You are the island’s last courier.</p><button class="action" id="begin">Begin your route　↗</button><div class="rule bottom"><span>AN OPEN-WORLD FIELD JOURNAL</span><span>01—03</span></div></article></section>
+<section class="veil" id="panel" hidden><article class="paper" id="panelbody"></article></section>
+<div id="error" hidden></div>
+<script src="vendor/three.min.js"></script><script src="src/atlas.js"></script><script src="src/world.js"></script><script src="src/courier.js"></script><script src="src/interface.js"></script><script src="src/trial.js"></script><script src="src/life.js"></script><script src="src/game.js"></script>
+</body></html>
