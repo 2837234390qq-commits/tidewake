@@ -24,3 +24,7 @@ Unzip the entire folder, then open **game/index.html** in desktop Chrome with We
 
 ## Local verification (optional; development only)
 Run `python qa/check_release.py` for static reference, size, image and kit-identity checks. The optional `qa/playthrough.py` is a reproducible Playwright/Chromium test; set `CHROMIUM_PATH` to an installed Chromium executable if needed. It sends real keyboard, pointer and UI actions. The `#qa` mode advances simulated time deterministically without teleporting or changing quest state; the last test also checks the normal frame loop without it. Test captures go in a new temporary directory, not over the packaged screenshots. None of these development tools are needed to play.
+
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/2837234390qq-commits/tidewake/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/2837234390qq-commits/tidewake/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
